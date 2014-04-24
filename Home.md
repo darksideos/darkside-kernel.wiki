@@ -1,1 +1,1 @@
-Welcome to the darkside-kernel wiki!
+We have extensively documented the design and ideas for DarkSide OS at http://wiki.darksideproject.com/wiki/DarkSide_OS .
